@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>色反応時間実験</title>
+
+<style>
+body{
+    font-family:sans-serif;
+    text-align:center;
+    background:#f5f5f5;
+    padding:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+#stimulus{
+    width:300px;
+    height:300px;
+    margin:20px auto;
+    border:4px solid #333;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    font-weight:bold;
+}
+
+button{
+    padding:15px 30px;
+    font-size:20px;
+    margin:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:8px;
+}
+
+th{
+    background:#333;
+    color:white;
+}
+
+canvas{
+    background:white;
+    border:1px solid #ccc;
+    margin-top:20px;
+}
+
+#downloadBtn{
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>色ごとの反応時間実験</h1>
+
+<p>
+色が表示されたら、できるだけ速くボタンを押してください。
+</p>
+
+<div id="progress">0 / 15問</div>
+
+<div id="stimulus">
+開始を押してください
+</div>
+
+<button id="startBtn">
+実験開始
+</button>
+
+<br>
+
+<button id="reactionBtn" disabled>
+押す
+</button>
+
+<div id="message"></div>
+
+<h2>結果</h2>
+
+<table>
+<tr>
+<th>色</th>
+<th>記録数</th>
+<th>有効数</th>
+<th>平均(ms)</th>
+<th>最速(ms)</th>
+</tr>
+
+<tr>
+<td>赤</td>
+<td id="redCount">0</td>
+<td id="redValid">0</td>
+<td id="redAvg">-</td>
+<td id="redBest">-</td>
+</tr>
+
+<tr>
+<td>青</td>
+<td id="blueCount">0</td>
+<td id="blueValid">0</td>
+<td id="blueAvg">-</td>
+<td id="blueBest">-</td>
+</tr>
+
+<tr>
+<td>緑</td>
+<td id="greenCount">0</td>
+<td id="greenValid">0</td>
+<td id="greenAvg">-</td>
+<td id="greenBest">-</td>
+</tr>
+
+<tr>
+<td>黄</td>
+<td id="yellowCount">0</td>
+<td id="yellowValid">0</td>
+<td id="yellowAvg">-</td>
+<td id="yellowBest">-</td>
+</tr>
+</table>
+
+<canvas id="graph" width="800" height="450"></canvas>
+
+<br><br>
+
+<button id="downloadBtn">
+CSVダウンロード
+</button>
+
+<script>
+/* ここにあなたが貼ったJavaScriptコード全体を入れる */
+</script>
+
+</body>
+</html>
